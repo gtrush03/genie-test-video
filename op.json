@@ -1,0 +1,16 @@
+{
+  "name": "models/veo-3.0-fast-generate-001/operations/t4itqp9vek7h",
+  "done": true,
+  "response": {
+    "@type": "type.googleapis.com/google.ai.generativelanguage.v1beta.PredictLongRunningResponse",
+    "generateVideoResponse": {
+      "generatedSamples": [
+        {
+          "video": {
+            "uri": "https://generativelanguage.googleapis.com/v1beta/files/mkmbx6l7fvwu:download?alt=media"
+          }
+        }
+      ]
+    }
+  }
+}
